@@ -1,0 +1,8 @@
+{
+  "short_name": "Tater-Check",
+  "name": "Tater-Check - Potato Disease Detection",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2e7d32",
+  "background_color": "#ffffff"
+}
